@@ -1,0 +1,9 @@
+.env
+.env.local
+nextjs/node_modules/
+nextjs/.next/
+nextjs/tsconfig.tsbuildinfo
+.DS_Store
+.idea/
+.vscode/
+*.log
